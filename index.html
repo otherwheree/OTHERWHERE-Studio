@@ -2,36 +2,52 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#080b22">
   <title>OTHERWHERE — Studio Prototype</title>
   <link rel="stylesheet" href="./src/style.css">
   <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
-      }
-    }
+    { "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+    } }
   </script>
 </head>
 <body>
   <main id="app">
     <div class="hud">
-      <div class="brand">OTHERWHERE <span>STUDIO / 0.1</span></div>
-      <div class="hint">DRAG TO LOOK AROUND · PINCH TO ZOOM</div>
+      <div class="brand">OTHERWHERE <span>STUDIO / 0.2 · CHARACTER WORKSHOP</span></div>
+      <div class="hint">DRAG TO ROTATE · PINCH TO ZOOM</div>
     </div>
-    <div id="stage" aria-label="Interactive 3D narrator prototype"></div>
+    <div id="stage" aria-label="Interactive 3D character preview"></div>
     <section class="intro">
-      <p class="eyebrow">CHARACTER STUDY 001</p>
-      <h1>The Narrator</h1>
-      <p>A witness from somewhere beyond the familiar.</p>
-      <div class="status"><i></i> FOUNDATION PROTOTYPE</div>
+      <p class="eyebrow">SCULPTED CHARACTER WORKSHOP</p>
+      <h1 id="character-title">The Preview Space</h1>
+      <p id="character-subtitle">Import a custom GLB to begin a character study.</p>
+      <div class="status"><i></i><span id="preview-status">WAITING FOR MODEL</span></div>
     </section>
     <div class="footer">BEAUTIFUL WORLDS. SOMETHING ISN'T RIGHT.</div>
+
+    <section class="workshop" aria-label="Character workshop controls">
+      <div class="panel-heading">
+        <div><span class="panel-kicker">WORKSHOP / 01</span><h2>Character import</h2></div>
+        <span class="panel-note">LOCAL PREVIEW</span>
+      </div>
+      <label class="file-control">SCULPTED MODEL <input id="model-file" type="file" accept=".glb,model/gltf-binary"></label>
+      <label class="file-control secondary">CHARACTER MANIFEST <span>Optional JSON</span><input id="manifest-file" type="file" accept=".json,application/json"></label>
+      <div class="model-meta">
+        <div><span>ANATOMY / FORM</span><strong id="anatomy-value">Not assessed</strong></div>
+        <div><span>RIG STATUS</span><strong id="rig-value">Unknown</strong></div>
+        <div><span>ANIMATION CLIPS</span><strong id="clips-value">0 detected</strong></div>
+      </div>
+      <div class="animation-row">
+        <select id="clip-select" aria-label="Animation clip"><option value="">No animation clips</option></select>
+        <button id="play-clip" type="button" disabled>PLAY CLIP</button>
+      </div>
+      <p id="import-message" role="status">Choose a .glb model. A self-contained GLB is recommended.</p>
+    </section>
     <div id="error" role="status"></div>
   </main>
   <script type="module" src="./src/main.js"></script>
 </body>
 </html>
-
