@@ -1,0 +1,24 @@
+{
+  "character_id": "character_001",
+  "display_name": "New Character",
+  "description": "Replace this description with the character's concept.",
+  "model": {
+    "src": "assets/characters/character-001.glb",
+    "format": "glb",
+    "scale": 1,
+    "rotation_y": 0
+  },
+  "rig": {
+    "type": "custom",
+    "status": "unrigged"
+  },
+  "animations": [],
+  "visual_notes": {
+    "silhouette": "Describe the unique outer shape.",
+    "materials": [],
+    "signature_details": []
+  },
+  "continuity_rules": [
+    "Do not alter signature proportions or details without an approved design update."
+  ]
+}
