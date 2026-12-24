@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://otherwheree.github.io/OTHERWHERE-Studio/schemas/character.schema.json",
+  "title": "OTHERWHERE Sculpted Character Manifest",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["character_id", "display_name", "model", "rig"],
+  "properties": {
+    "character_id": { "type": "string", "minLength": 1 },
+    "display_name": { "type": "string", "minLength": 1 },
+    "description": { "type": "string" },
+    "model": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["src", "format"],
+      "properties": {
+        "src": { "type": "string", "minLength": 1 },
+        "format": { "const": "glb" },
+        "scale": { "type": "number", "exclusiveMinimum": 0 },
+        "rotation_y": { "type": "number" }
+      }
+    },
+    "rig": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type", "status"],
+      "properties": {
+        "type": { "enum": ["none", "humanoid", "custom"] },
+        "status": { "enum": ["unrigged", "rigged", "needs_review"] },
+        "skeleton_root": { "type": "string" }
+      }
+    },
+    "animations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "clip"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "clip": { "type": "string", "minLength": 1 },
+          "loop": { "type": "boolean", "default": true }
+        }
+      }
+    },
+    "visual_notes": {
+      "type": "object",
+      "properties": {
+        "silhouette": { "type": "string" },
+        "materials": { "type": "array", "items": { "type": "string" } },
+        "signature_details": { "type": "array", "items": { "type": "string" } }
+      },
+      "additionalProperties": false
+    },
+    "continuity_rules": { "type": "array", "items": { "type": "string" } }
+  }
+}
