@@ -1,1 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#080b22">
+  <title>OTHERWHERE — Studio Prototype</title>
+  <link rel="stylesheet" href="./src/style.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <main id="app">
+    <div class="hud">
+      <div class="brand">OTHERWHERE <span>STUDIO / 0.1</span></div>
+      <div class="hint">DRAG TO LOOK AROUND · PINCH TO ZOOM</div>
+    </div>
+    <div id="stage" aria-label="Interactive 3D narrator prototype"></div>
+    <section class="intro">
+      <p class="eyebrow">CHARACTER STUDY 001</p>
+      <h1>The Narrator</h1>
+      <p>A witness from somewhere beyond the familiar.</p>
+      <div class="status"><i></i> FOUNDATION PROTOTYPE</div>
+    </section>
+    <div class="footer">BEAUTIFUL WORLDS. SOMETHING ISN'T RIGHT.</div>
+    <div id="error" role="status"></div>
+  </main>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
 
