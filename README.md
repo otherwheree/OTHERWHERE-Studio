@@ -7,6 +7,7 @@ OTHERWHERE is an experimental, mobile-friendly browser prototype and an AI-reada
 This repository is an early foundation, not a finished animation studio.
 
 - The current preview uses Three.js and procedural placeholder geometry for the Narrator.
+- A sculpted-character manifest schema and GLB loader foundation are now available; they are not yet connected to the preview.
 - The Narrator's JSON file is a concept specification; it is not yet loaded by the renderer.
 - Scene and story files describe production data. They do not yet drive an automatic text-to-animation pipeline.
 - No finished character rig, animation export pipeline, bundled models, music, or textures are included.
@@ -22,9 +23,12 @@ On a phone, open the hosted preview in a modern browser with WebGL support. Drag
 ## Project structure
 
 - `src/main.js` — Three.js prototype and render loop.
+- `src/character-loader.js` — loads custom sculpted GLB characters and exposes their animation clips.
 - `src/style.css` — responsive presentation.
 - `data/narrator.json` — Narrator concept and continuity rules.
-- `schemas/` — JSON schemas and example scene data.
+- `schemas/` — JSON schemas and example scene data, including the sculpted-character manifest.
+- `data/characters/` — character manifest templates.
+- `docs/SCULPTED_CHARACTER_PIPELINE.md` — modelling, rigging, GLB export, and runtime workflow.
 - `docs/VISUAL_BIBLE.md` — visual and storytelling rules.
 - `docs/ROADMAP.md` — planned development stages.
 - `LICENSES_AND_ASSETS.md` — asset provenance and licensing policy.
