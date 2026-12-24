@@ -41,14 +41,6 @@ try {
   rim.position.set(2, 2, -2);
   scene.add(rim);
 
-  const placeholder = new THREE.Group();
-  scene.add(placeholder);
-  const darkMat = new THREE.MeshToonMaterial({ color: 0x101326 });
-  const torso = new THREE.Mesh(new THREE.CapsuleGeometry(.7, 1.25, 5, 12), darkMat);
-  torso.position.y = .8; placeholder.add(torso);
-  const head = new THREE.Mesh(new THREE.SphereGeometry(.52, 20, 16), darkMat);
-  head.position.y = 2.15; placeholder.add(head);
-
   const starPositions = [];
   for (let i=0;i<220;i++) starPositions.push((Math.random()-.5)*18,Math.random()*10-2,-Math.random()*12-2);
   const starGeo = new THREE.BufferGeometry();
@@ -81,7 +73,6 @@ try {
       const center = box.getCenter(new THREE.Vector3());
       nextCharacter.root.position.sub(center);
       scene.add(nextCharacter.root);
-      placeholder.visible = false;
       if (loadedCharacter) {
         scene.remove(loadedCharacter.root);
         loadedCharacter.dispose();
