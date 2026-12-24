@@ -1,0 +1,12 @@
+{
+  "title": "Story title",
+  "episode_id": "episode_001",
+  "standalone_premise": "A complete mystery that works for a first-time viewer.",
+  "world_rule": "One unusual rule that shapes this story.",
+  "characters": [
+    "character_id"
+  ],
+  "mystery_clue": "A subtle clue that may connect to wider lore.",
+  "ending": "A satisfying reveal or deliberate unanswered question.",
+  "narrator_frame": "Optional short opening or closing narration."
+}
