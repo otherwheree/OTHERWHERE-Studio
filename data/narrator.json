@@ -1,0 +1,19 @@
+{
+  "id": "narrator_001",
+  "working_name": "The Narrator",
+  "origin": "Unknown; associated with the space between worlds",
+  "appearance": {
+    "silhouette": "Near-black human-like figure",
+    "face": "Featureless darkness with two pale visible eyes",
+    "clothing": "Oversized dark garment with unusual eye motifs",
+    "signature_colors": ["midnight blue", "black", "violet", "pale silver"]
+  },
+  "personality": ["calm", "observant", "enigmatic", "occasionally unsettling"],
+  "story_role": "Recurring witness and storyteller",
+  "continuity_rules": [
+    "Keep the silhouette and eye placement recognisable.",
+    "Do not explain the Narrator's origin early.",
+    "Use small behavioural changes as clues, not random redesigns."
+  ],
+  "status": "concept specification; not a final 3D rig"
+}
