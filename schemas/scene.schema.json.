@@ -1,0 +1,24 @@
+{
+  "scene_id": "scene_001",
+  "duration_seconds": 5,
+  "environment_id": "environment_001",
+  "camera": {
+    "shot": "wide",
+    "movement": "slow_push_in"
+  },
+  "lighting": {
+    "mood": "dreamlike_uncanny",
+    "key_color": "blue"
+  },
+  "characters": [
+    {
+      "id": "narrator_001",
+      "action": "idle_float"
+    }
+  ],
+  "sound": {
+    "ambience": "distant_wind",
+    "music": "minimal_ambient"
+  },
+  "transition_out": "soft_dissolve"
+}
